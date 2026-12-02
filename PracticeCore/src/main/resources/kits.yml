@@ -1,0 +1,134 @@
+# Flag-based kit definitions (MMC-style unified engine)
+kits:
+  bedfight:
+    display-name: "<red>BedFight</red>"
+    icon: "RED_BED"
+    slot: 10
+    respawn-seconds: 3
+    goals-to-win: 0
+    rules:
+      - BUILD
+      - HAS_BED
+      - NO_HUNGER
+      - NO_FALL_DAMAGE
+    items:
+      0: "WOODEN_SWORD:1"
+      1: "WOODEN_PICKAXE:1"
+      2: "WOODEN_AXE:1"
+      3: "SHEARS:1"
+      4: "WHITE_WOOL:64"
+    armor:
+      helmet: "LEATHER_HELMET"
+      chestplate: "LEATHER_CHESTPLATE"
+      leggings: "LEATHER_LEGGINGS"
+      boots: "LEATHER_BOOTS"
+
+  fireballfight:
+    display-name: "<gold>Fireball Fight</gold>"
+    icon: "FIRE_CHARGE"
+    slot: 12
+    respawn-seconds: 3
+    goals-to-win: 0
+    rules:
+      - BUILD
+      - HAS_BED
+      - FIREBALL_JUMP
+      - TNT_AUTO_IGNITE
+      - NO_HUNGER
+      - NO_FALL_DAMAGE
+    items:
+      0: "STONE_SWORD:1"
+      1: "WOODEN_PICKAXE:1"
+      2: "SHEARS:1"
+      3: "FIRE_CHARGE:6"
+      4: "TNT:2"
+      5: "LADDER:8"
+      6: "WHITE_WOOL:64"
+      7: "WHITE_WOOL:64"
+    armor:
+      helmet: "LEATHER_HELMET"
+      chestplate: "LEATHER_CHESTPLATE"
+      leggings: "LEATHER_LEGGINGS"
+      boots: "LEATHER_BOOTS"
+
+  thebridge:
+    display-name: "<aqua>The Bridge</aqua>"
+    icon: "TERRACOTTA"
+    slot: 14
+    respawn-seconds: 0
+    goals-to-win: 5
+    rules:
+      - BUILD
+      - PORTAL_GOAL
+      - NO_HUNGER
+      - NO_FALL_DAMAGE
+    items:
+      0: "IRON_SWORD:1"
+      1: "BOW:1"
+      2: "DIAMOND_PICKAXE:1"
+      3: "WHITE_TERRACOTTA:64"
+      4: "WHITE_TERRACOTTA:64"
+      5: "GOLDEN_APPLE:8"
+      8: "ARROW:1"
+    armor:
+      helmet: "LEATHER_HELMET"
+      chestplate: "LEATHER_CHESTPLATE"
+      leggings: "LEATHER_LEGGINGS"
+      boots: "LEATHER_BOOTS"
+
+  emeraldrush:
+    display-name: "<green>Emerald Rush</green>"
+    icon: "EMERALD"
+    slot: 16
+    respawn-seconds: 4
+    goals-to-win: 0
+    rules:
+      - BUILD
+      - HAS_BED
+      - EMERALD_RUSH
+      - TNT_AUTO_IGNITE
+      - NO_HUNGER
+      - NO_FALL_DAMAGE
+    items:
+      0: "STONE_SWORD:1"
+      1: "IRON_PICKAXE:1"
+      2: "SHEARS:1"
+      3: "ENDER_PEARL:1"
+      4: "TNT:1"
+      5: "WHITE_WOOL:64"
+    armor:
+      helmet: "IRON_HELMET"
+      chestplate: "IRON_CHESTPLATE"
+      leggings: "LEATHER_LEGGINGS"
+      boots: "LEATHER_BOOTS"
+
+  uhc:
+    display-name: "<yellow>Build UHC</yellow>"
+    icon: "LAVA_BUCKET"
+    slot: 22
+    respawn-seconds: 0
+    goals-to-win: 0
+    rules:
+      - BUILD
+      - LIQUIDS
+      - GOLDEN_HEADS
+    items:
+      0: "DIAMOND_SWORD:1"
+      1: "FISHING_ROD:1"
+      2: "BOW:1"
+      3: "DIAMOND_PICKAXE:1"
+      4: "DIAMOND_AXE:1"
+      5: "GOLDEN_APPLE:6"
+      6: "WATER_BUCKET:1"
+      7: "LAVA_BUCKET:1"
+      8: "COBBLESTONE:64"
+      9: "ARROW:24"
+      10: "WATER_BUCKET:1"
+      11: "LAVA_BUCKET:1"
+      12: "OAK_PLANKS:64"
+      13: "COOKED_BEEF:16"
+    armor:
+      helmet: "DIAMOND_HELMET"
+      chestplate: "DIAMOND_CHESTPLATE"
+      leggings: "DIAMOND_LEGGINGS"
+      boots: "DIAMOND_BOOTS"

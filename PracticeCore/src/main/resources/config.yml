@@ -1,0 +1,44 @@
+# ============================================================
+# PracticeCore Configuration (Paper 1.21.1)
+# ============================================================
+
+# 1.8.9 PvP style (removes 1.9+ attack cooldown via GENERIC_ATTACK_SPEED)
+combat:
+  legacy-attack-speed: true
+  knockback-horizontal-multiplier: 1.0
+  knockback-vertical-multiplier: 1.0
+  fireball:
+    speed: 1.35
+    yield: 2.2
+    cooldown-ms: 650
+    jump-horizontal: 1.35
+    jump-vertical: 0.92
+    self-damage: 2.0
+    enemy-damage: 3.5
+  tnt:
+    fuse-ticks: 45
+    yield: 3.2
+    jump-horizontal: 1.55
+    jump-vertical: 1.05
+    self-damage: 3.0
+    enemy-damage: 5.0
+
+lobby:
+  # Per-player WorldBorder (only shown in lobby, cleared during matches)
+  use-player-worldborder: true
+  worldborder-size: 160.0
+  min-y-bounce: 40.0
+  hide-other-players-in-lobby: false
+  spawn:
+    world: "world"
+    x: 0.5
+    y: 100.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+
+match:
+  countdown-seconds: 3
+  end-delay-seconds: 4
+  bed-defense-scan-radius: 4
+  emerald-spawn-interval-seconds: 12

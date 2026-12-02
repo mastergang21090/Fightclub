@@ -1,0 +1,27 @@
+name: PracticeCore
+version: 1.0.0
+main: ir.practice.PracticePlugin
+api-version: '1.21'
+author: PracticeDev
+description: Modular MMC-style Practice Core plugin (Lobby + BedFight, FireballFight, TheBridge, EmeraldRush, UHC)
+commands:
+  practice:
+    description: Admin setup command for lobby and arenas
+    usage: /practice <setlobby|arena|reload>
+    permission: practice.admin
+  queue:
+    description: Join a practice kit queue or open the queue GUI
+    usage: /queue [kit]
+  duel:
+    description: Challenge or accept a duel from another player
+    usage: /duel <player|accept> [kit]
+  leave:
+    description: Leave your current queue, match, or spectator mode
+    usage: /leave
+  spectate:
+    description: Spectate an ongoing match
+    usage: /spectate <player>
+permissions:
+  practice.admin:
+    description: Allows configuring lobby and arenas
+    default: op
